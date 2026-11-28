@@ -1982,6 +1982,54 @@ void imprimirCajaMenu(const char* titulo, const char* subtitulo, const char* con
     repetir("=", ANCHO_MENU); cout << "\n";
 }
 
+// --------------------------------------------------------------------
+//  Menus dinamicos: solo se muestran las opciones que tienen sentido
+//  con los datos que existen en este momento.
+//  Las opciones visibles se renumeran 1..k; el "0" siempre es volver/salir.
+// --------------------------------------------------------------------
+struct OpcionMenu {
+    const char* texto;   // texto SIN numero ("Registrar vehiculo")
+    int         codigo;  // identificador fijo de la accion (no cambia aunque cambie el numero mostrado)
+    bool        visible; // false = no se dibuja ni se puede elegir
+};
+
+const int MAX_OPCIONES_MENU = 16;
+
+// Dibuja el menu con las opciones visibles y retorna el CODIGO de la elegida (0 = volver)
+int elegirOpcionMenu(const char* titulo, const char* subtitulo, const OpcionMenu ops[], int n,
+                     const char* textoVolver) {
+    char lineas[MAX_OPCIONES_MENU][80];
+    const char* punteros[MAX_OPCIONES_MENU];
+    int codigos[MAX_OPCIONES_MENU];
+    int visibles = 0;
+    for (int i = 0; i < n && visibles < MAX_OPCIONES_MENU - 1; i++) {
+        if (!ops[i].visible) continue;
+        snprintf(lineas[visibles], sizeof(lineas[visibles]), "%d. %s", visibles + 1, ops[i].texto);
+        punteros[visibles] = lineas[visibles];
+        codigos[visibles] = ops[i].codigo;
+        visibles++;
+    }
+    snprintf(lineas[visibles], sizeof(lineas[visibles]), "0. %s", textoVolver);
+    punteros[visibles] = lineas[visibles];
+    imprimirCajaMenu(titulo, subtitulo, punteros, visibles + 1);
+
+    int op = pedirOpcion("Seleccione una opcion: ", visibles);
+    if (op == 0) return 0;
+    return codigos[op - 1];
+}
+
+// Condiciones que deciden si una opcion se muestra (un contador < 0 = error de archivo = no se muestra)
+bool hayVehiculos()          { return contarVehiculosActivos() > 0; }
+bool hayMecanicosActivos()   { return contarMecanicosActivos() > 0; }
+bool hayMecanicosTotales()   { return contarMecanicosTotales() > 0; }
+bool hayRepuestos()          { return contarRepuestosActivos() > 0; }
+bool hayOrdenes()            { return contarOrdenesTotales() > 0; }
+bool hayOrdenesAbiertas()    { return contarOrdenesPorEstado("ABIERTA") > 0; }
+bool hayOrdenesCerradas()    { return contarOrdenesPorEstado("CERRADA") > 0; }
+bool hayOrdenesAnulables()   { return hayOrdenesAbiertas() || hayOrdenesCerradas(); }
+bool puedeAbrirOrden()       { return hayVehiculos() && hayMecanicosActivos(); }
+bool puedeAgregarRepuesto()  { return hayOrdenesAbiertas() && hayRepuestos(); }
+
 const int ANCHO_CAJA = 64;
 
 void imprimirLineaCaja(const char* texto) {
@@ -2212,15 +2260,20 @@ void menuListarVehiculos() {
 }
 
 void submenuVehiculos() {
-    const char* opciones[] = {"1. Registrar vehiculo", "2. Buscar vehiculo", "3. Actualizar vehiculo",
-                              "4. Eliminar vehiculo", "5. Listar vehiculos", "0. Volver al menu principal"};
     int op = -1;
     while (op != 0 && !entradaTerminada) {
         char sub[60];
         snprintf(sub, sizeof(sub), "Vehiculos registrados: %d", noNegativo(contarVehiculosActivos()));
+        bool hay = hayVehiculos();
+        const OpcionMenu opciones[] = {
+            {"Registrar vehiculo", 1, true},
+            {"Buscar vehiculo",    2, hay},
+            {"Actualizar vehiculo",3, hay},
+            {"Eliminar vehiculo",  4, hay},
+            {"Listar vehiculos",   5, hay}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("GESTION DE VEHICULOS", sub, opciones, 6);
-        op = pedirOpcion("Seleccione una opcion: ", 5);
+        op = elegirOpcionMenu("GESTION DE VEHICULOS", sub, opciones, 5, "Volver al menu principal");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
@@ -2379,15 +2432,18 @@ void menuDarBajaMecanico() {
 }
 
 void submenuMecanicos() {
-    const char* opciones[] = {"1. Registrar mecanico", "2. Buscar mecanico por ID", "3. Listar mecanicos",
-                              "4. Dar de baja mecanico", "0. Volver al menu principal"};
     int op = -1;
     while (op != 0 && !entradaTerminada) {
         char sub[60];
         snprintf(sub, sizeof(sub), "Mecanicos activos: %d", noNegativo(contarMecanicosActivos()));
+        const OpcionMenu opciones[] = {
+            {"Registrar mecanico",      1, true},
+            {"Buscar mecanico por ID",  2, hayMecanicosTotales()},
+            {"Listar mecanicos",        3, hayMecanicosTotales()},
+            {"Dar de baja mecanico",    4, hayMecanicosActivos()}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("GESTION DE MECANICOS", sub, opciones, 5);
-        op = pedirOpcion("Seleccione una opcion: ", 4);
+        op = elegirOpcionMenu("GESTION DE MECANICOS", sub, opciones, 4, "Volver al menu principal");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
@@ -2611,16 +2667,21 @@ void menuListarRepuestos() {
 }
 
 void submenuInventario() {
-    const char* opciones[] = {"1. Registrar repuesto", "2. Buscar repuesto", "3. Registrar entrada de mercancia",
-                              "4. Listar repuestos", "5. Cambiar precio", "6. Eliminar repuesto",
-                              "0. Volver al menu principal"};
     int op = -1;
     while (op != 0 && !entradaTerminada) {
         char sub[60];
         snprintf(sub, sizeof(sub), "Repuestos registrados: %d", noNegativo(contarRepuestosActivos()));
+        bool hay = hayRepuestos();
+        const OpcionMenu opciones[] = {
+            {"Registrar repuesto",              1, true},
+            {"Buscar repuesto",                 2, hay},
+            {"Registrar entrada de mercancia",  3, hay},
+            {"Listar repuestos",                4, hay},
+            {"Cambiar precio",                  5, hay},
+            {"Eliminar repuesto",               6, hay}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("INVENTARIO DE REPUESTOS", sub, opciones, 7);
-        op = pedirOpcion("Seleccione una opcion: ", 6);
+        op = elegirOpcionMenu("INVENTARIO DE REPUESTOS", sub, opciones, 6, "Volver al menu principal");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
@@ -3040,17 +3101,24 @@ void menuListarOrdenes() {
 }
 
 void submenuOrdenes() {
-    const char* opciones[] = {"1. Abrir orden", "2. Agregar repuesto a orden", "3. Quitar repuesto de orden",
-                              "4. Cerrar orden", "5. Anular orden", "6. Ver detalle de orden",
-                              "7. Listar ordenes", "0. Volver al menu principal"};
     int op = -1;
     while (op != 0 && !entradaTerminada) {
         char sub[80];
         snprintf(sub, sizeof(sub), "Ordenes: %d (abiertas: %d)", noNegativo(contarOrdenesTotales()),
                  noNegativo(contarOrdenesPorEstado("ABIERTA")));
+        bool abiertas = hayOrdenesAbiertas();
+        bool hay = hayOrdenes();
+        const OpcionMenu opciones[] = {
+            {"Abrir orden",                 1, puedeAbrirOrden()},
+            {"Agregar repuesto a orden",    2, puedeAgregarRepuesto()},
+            {"Quitar repuesto de orden",    3, abiertas},
+            {"Cerrar orden",                4, abiertas},
+            {"Anular orden",                5, hayOrdenesAnulables()},
+            {"Ver detalle de orden",        6, hay},
+            {"Listar ordenes",              7, hay}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("ORDENES DE SERVICIO", sub, opciones, 8);
-        op = pedirOpcion("Seleccione una opcion: ", 7);
+        op = elegirOpcionMenu("ORDENES DE SERVICIO", sub, opciones, 7, "Volver al menu principal");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
@@ -3160,13 +3228,15 @@ void menuReporteFacturacionMecanicos() {
 }
 
 void submenuReportes() {
-    const char* opciones[] = {"1. Historial de un vehiculo", "2. Repuestos mas utilizados",
-                              "3. Facturacion por mecanico", "0. Volver al menu principal"};
     int op = -1;
     while (op != 0 && !entradaTerminada) {
+        const OpcionMenu opciones[] = {
+            {"Historial de un vehiculo",   1, hayVehiculos()},
+            {"Repuestos mas utilizados",   2, hayOrdenesCerradas()},
+            {"Facturacion por mecanico",   3, hayMecanicosTotales()}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("REPORTES", nullptr, opciones, 4);
-        op = pedirOpcion("Seleccione una opcion: ", 3);
+        op = elegirOpcionMenu("REPORTES", nullptr, opciones, 3, "Volver al menu principal");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
@@ -3236,17 +3306,25 @@ void submenuMantenimiento() {
 //  4.10 Menu principal
 // --------------------------------------------------------------------
 void menuPrincipal(const char* nombreTaller) {
-    const char* opciones[] = {"1. Gestion de Vehiculos", "2. Gestion de Mecanicos",
-                              "3. Inventario de Repuestos", "4. Ordenes de Servicio",
-                              "5. Reportes", "6. Mantenimiento", "0. Salir"};
     char subtitulo[150];
     snprintf(subtitulo, sizeof(subtitulo), "Taller: %s", nombreTaller);
 
     bool salir = false;
     while (!salir && !entradaTerminada) {
+        // Ordenes solo tiene sentido si se puede abrir una orden o ya existen ordenes;
+        // Reportes solo si alguno de sus tres reportes tiene datos.
+        bool verOrdenes  = puedeAbrirOrden() || hayOrdenes();
+        bool verReportes = hayVehiculos() || hayOrdenesCerradas() || hayMecanicosTotales();
+        const OpcionMenu opciones[] = {
+            {"Gestion de Vehiculos",    1, true},
+            {"Gestion de Mecanicos",    2, true},
+            {"Inventario de Repuestos", 3, true},
+            {"Ordenes de Servicio",     4, verOrdenes},
+            {"Reportes",                5, verReportes},
+            {"Mantenimiento",           6, true}
+        };
         limpiarPantalla();
-        imprimirCajaMenu("SISTEMA DE GESTION DE TALLER", subtitulo, opciones, 7);
-        int op = pedirOpcion("Seleccione una opcion: ", 6);
+        int op = elegirOpcionMenu("SISTEMA DE GESTION DE TALLER", subtitulo, opciones, 6, "Salir");
         if (entradaTerminada) break;
         if (op != 0) limpiarPantalla();
         switch (op) {
