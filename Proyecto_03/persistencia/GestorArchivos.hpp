@@ -1,0 +1,5 @@
+#ifndef GESTOR_ARCHIVOS_HPP
+#define GESTOR_ARCHIVOS_HPP
+
+
+#endif
