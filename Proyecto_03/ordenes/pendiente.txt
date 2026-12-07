@@ -1,1 +1,0 @@
-solo falta operaciones orden .cpp
