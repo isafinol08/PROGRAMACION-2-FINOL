@@ -9,6 +9,11 @@
 #include "../repuestos/OperacionesRepuestos.hpp"
 #include "../utilidades/Constantes.hpp"
 #include "../vehiculos/OperacionesVehiculos.hpp"
+#include "../mecanicos/Mecanico.hpp"
+#include "../ordenes/DetalleOrden.hpp"
+#include "../ordenes/OrdenServicio.hpp"
+#include "../repuestos/Repuesto.hpp"
+#include "../vehiculos/Vehiculo.hpp"
 
 using namespace std;
 

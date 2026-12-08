@@ -3,8 +3,6 @@
 #include <climits>
 #include <cstdio>
 #include <iostream>
-#include "Interfaz.hpp"
-
 #include <climits>
 #include <cstdio>
 #include <iostream>
@@ -14,6 +12,7 @@
 #include "../utilidades/Constantes.hpp"
 #include "../utilidades/Formatos.hpp"
 #include "../vehiculos/OperacionesVehiculos.hpp"
+#include "../vehiculos/Vehiculo.hpp"
 
 using namespace std;
 

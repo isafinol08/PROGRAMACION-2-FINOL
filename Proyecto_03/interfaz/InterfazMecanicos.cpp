@@ -6,6 +6,7 @@
 #include "../mecanicos/OperacionesMecanicos.hpp"
 #include "../ordenes/OperacionesOrdenes.hpp"
 #include "../utilidades/Constantes.hpp"
+#include "../mecanicos/Mecanico.hpp"
 
 using namespace std;
 

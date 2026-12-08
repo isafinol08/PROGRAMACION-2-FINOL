@@ -11,6 +11,9 @@
 #include "../taller/Taller.hpp"
 #include "../utilidades/Constantes.hpp"
 #include "../vehiculos/OperacionesVehiculos.hpp"
+#include "../mecanicos/Mecanico.hpp"
+#include "../repuestos/Repuesto.hpp"
+#include "../vehiculos/Vehiculo.hpp"
 
 using namespace std;
 

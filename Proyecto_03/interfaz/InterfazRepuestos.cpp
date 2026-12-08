@@ -7,6 +7,7 @@
 #include "../repuestos/OperacionesRepuestos.hpp"
 #include "../utilidades/Constantes.hpp"
 #include "../utilidades/Formatos.hpp"
+#include "../repuestos/Repuesto.hpp"
 
 using namespace std;
 

@@ -3,12 +3,13 @@
 
 #include <string>
 
-#include "../mecanicos/Mecanico.hpp"
-#include "../ordenes/DetalleOrden.hpp"
-#include "../ordenes/OrdenServicio.hpp"
-#include "../repuestos/Repuesto.hpp"
 #include "../utilidades/Resultado.hpp"
-#include "../vehiculos/Vehiculo.hpp"
+
+// Solo se mencionan por referencia o arreglo: basta la declaracion anticipada
+class Vehiculo;
+class Mecanico;
+class Repuesto;
+class OrdenServicio;
 
 // Menus, lectura de datos del usuario y presentacion de resultados.
 // NO abre archivos ni modifica registros: delega en los modulos de operaciones.
