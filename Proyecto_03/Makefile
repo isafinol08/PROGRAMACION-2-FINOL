@@ -36,18 +36,20 @@ $(PRUEBA): pruebas/prueba_clases.cpp $(LIBOBJ)
 prueba: $(PRUEBA)
 	$(PRUEBA)
 
-# make clean: funciona con sh (Linux/MSYS2) y con cmd.exe (Windows sin sh)
+# make clean
+# En Windows no hay `rm` garantizado en el PATH: se borra con PowerShell (siempre disponible),
+# que funciona igual si make usa cmd.exe o sh.exe. En Linux/macOS se usa rm.
+PRUEBA_D := $(PRUEBA:$(EXE)=.d)
 ifeq ($(OS),Windows_NT)
-ifeq ($(findstring sh,$(SHELL)),)
+vacio :=
+espacio := $(vacio) $(vacio)
+coma := ,
+BASURA := $(subst $(espacio),$(coma),$(OBJ) $(DEP) $(TARGET) $(PRUEBA) $(PRUEBA_D))
 clean:
-	-del /Q /F $(subst /,\,$(OBJ)) $(subst /,\,$(DEP)) $(TARGET) $(subst /,\,$(PRUEBA)) 2>nul
+	-powershell -NoProfile -Command "Remove-Item -Force -ErrorAction SilentlyContinue -Path $(BASURA)"
 else
 clean:
-	rm -f $(OBJ) $(DEP) $(TARGET) $(PRUEBA)
-endif
-else
-clean:
-	rm -f $(OBJ) $(DEP) $(TARGET) $(PRUEBA)
+	rm -f $(OBJ) $(DEP) $(TARGET) $(PRUEBA) $(PRUEBA_D)
 endif
 
 .PHONY: all clean prueba

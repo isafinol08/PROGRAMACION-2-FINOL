@@ -86,3 +86,6 @@ Resultado OperacionesRepuestos::eliminar(int idRepuesto) {
     if (enUso > 0) return RES_REPUESTO_EN_USO;
     return resultadoDeEscritura(GestorArchivos::marcarEliminado<Repuesto>(RUTA_REPUESTOS, idRepuesto));
 }
+
+
+// hola 
