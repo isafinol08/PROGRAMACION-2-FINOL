@@ -1,0 +1,22 @@
+=== CASO 5 ===
+compilaciones+enlace en make completo: 25
+-- make sin cambios:
+make: Nothing to be done for 'all'.
+-- tras modificar repuestos/OperacionesRepuestos.cpp:
+g++ -std=c++11 -Wall -Wextra -c repuestos/OperacionesRepuestos.cpp -o repuestos/OperacionesRepuestos.o
+g++ -std=c++11 -Wall -Wextra -o taller_app main.o taller/Mantenimiento.o taller/OperacionesTaller.o taller/Tal
+-- tras modificar repuestos/Repuesto.hpp (header):
+taller/Mantenimiento.o taller/Mantenimiento.cpp
+repuestos/OperacionesRepuestos.o repuestos/OperacionesRepuestos.cpp
+repuestos/Repuesto.o repuestos/Repuesto.cpp
+ordenes/OperacionesOrdenes.o ordenes/OperacionesOrdenes.cpp
+ordenes/Reportes.o ordenes/Reportes.cpp
+interfaz/InterfazBase.o interfaz/InterfazBase.cpp
+interfaz/InterfazOrdenes.o interfaz/InterfazOrdenes.cpp
+interfaz/InterfazRepuestos.o interfaz/InterfazRepuestos.cpp
+interfaz/InterfazSistema.o interfaz/InterfazSistema.cpp
+utilidades/Validaciones.o interfaz/InterfazVehiculos.o
+=== CASO 6 ===
+main.cpp:6:18: error: use of deleted function 'Validaciones::Validaciones()'
+utilidades/Validaciones.hpp:8:5: note: declared here
+main.cpp:6:14: error: use of deleted function 'Formatos::Formatos()'

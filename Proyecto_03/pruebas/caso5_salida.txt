@@ -1,0 +1,3 @@
+CASO 5 - make tras modificar solo repuestos/OperacionesRepuestos.cpp
+g++ -std=c++11 -Wall -Wextra -c repuestos/OperacionesRepuestos.cpp -o repuestos/OperacionesRepuestos.o
+g++ -std=c++11 -Wall -Wextra -o taller_app

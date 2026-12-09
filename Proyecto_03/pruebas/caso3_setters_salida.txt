@@ -1,0 +1,192 @@
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# ===== CASO 3: los setters protegen el objeto (no se escribe nada en disco) =====
+# --- paso 1: intentar actualizar el anio de un vehiculo a 1900 =====
+Seleccione una opcion: 1
+
+=============================================
+            GESTION DE VEHICULOS
+          Vehiculos registrados: 4
+=============================================
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 3
+
+--- ACTUALIZAR VEHICULO (escriba CANCELAR para abortar) ---
+Placa del vehiculo a actualizar: ABC123
+Datos actuales:
+  Vehiculo    : ABC123 - Toyota Corolla 2015  (ID 1)
+  Kilometraje : 60000 km
+  Propietario : Juan Perez  |  Cedula: V-123  |  Tel: 0414-111
+  Registrado  : 2026-11-29
+Nueva marca: Toyota
+Nuevo modelo: Corolla
+
+# anio fuera de rango (1950-2027): debe ser rechazado
+Nuevo anio (1950-2027): 1900
+ERROR: El valor debe estar entre 1950 y 2027.
+
+# se aborta la actualizacion
+Nuevo anio (1950-2027): CANCELAR
+Actualizacion cancelada. No se modifico nada.
+
+=============================================
+            GESTION DE VEHICULOS
+          Vehiculos registrados: 4
+=============================================
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver al menu principal
+=============================================
+
+# --- paso 2: mostrar el vehiculo, debe conservar su anio (2015) =====
+Seleccione una opcion: 2
+
+--- BUSCAR VEHICULO ---
+1. Por placa exacta
+2. Por propietario (nombre parcial)
+3. Por ID
+0. Volver
+Seleccione una opcion: 1
+Placa: ABC123
+  Vehiculo    : ABC123 - Toyota Corolla 2015  (ID 1)
+  Kilometraje : 60000 km
+  Propietario : Juan Perez  |  Cedula: V-123  |  Tel: 0414-111
+  Registrado  : 2026-11-29
+
+=============================================
+            GESTION DE VEHICULOS
+          Vehiculos registrados: 4
+=============================================
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver al menu principal
+=============================================
+
+# volver al menu principal
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# --- paso 3: registrar un repuesto con precio 0 =====
+Seleccione una opcion: 3
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 6
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- REGISTRAR REPUESTO (escriba CANCELAR para abortar) ---
+Codigo: TST-001
+Nombre: Repuesto de prueba
+Marca: Marca X
+
+# precio 0: debe ser rechazado
+Precio unitario: 0
+ERROR: El valor debe ser mayor que 0.
+Precio unitario: CANCELAR
+Registro cancelado. No se creo ningun repuesto.
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 6
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+
+# listar repuestos: el total no cambia
+Seleccione una opcion: 4
+
+--- INVENTARIO DE REPUESTOS ---
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+| ID | Codigo   | Nombre                     | Marca        |   Precio | Stock |   Min | Estado       |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+|  1 | FRN-001  | Pastillas freno            | Bosch        |    99.99 |    16 |     5 | OK           |
+|  2 | REP-002  | Filtro aceite              | Mann         |     8.00 |    27 |     5 | OK           |
+|  3 | REP-003  | Bujia                      | NGK          |     4.50 |    50 |    10 | OK           |
+|  4 | REP-004  | Aceite 10W40               | Castrol      |    12.00 |    12 |     5 | OK           |
+|  5 | REP-005  | Correa                     | Gates        |    15.00 |     0 |    15 | BAJO STOCK   |
+|  6 | REP-006  | Bateria                    | Moura        |    80.00 |     6 |     2 | OK           |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+Total de repuestos mostrados: 6
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 6
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 0
+
+[Fin de la entrada]
+
+Hasta pronto.

@@ -1,0 +1,23 @@
+# ===== CASO 1: compatibilidad con los .bin del Proyecto 2 (datos_p2/, sin modificar) =====
+# --- listar vehiculos ---
+1
+5
+0
+# --- listar mecanicos ---
+2
+3
+0
+# --- listar repuestos ---
+3
+4
+0
+# --- listar ordenes (todas) ---
+4
+7
+1
+# --- detalle de la orden 1 (4 lineas): lineas, precios historicos y total ---
+6
+1
+# --- volver y salir ---
+0
+0

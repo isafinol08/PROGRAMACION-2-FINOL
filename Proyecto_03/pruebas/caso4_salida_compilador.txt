@@ -1,0 +1,11 @@
+######## CASO 4: std::string en Vehiculo
+vehiculos/Vehiculo.hpp:67:32: error: static assertion failed: Vehiculo debe medir 288 bytes (formato del Proyecto 2)
+vehiculos/Vehiculo.hpp:67:32: note: the comparison reduces to '(320 == 288)'
+vehiculos/Vehiculo.hpp:68:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+######## variante: virtual
+vehiculos/Vehiculo.hpp:66:32: error: static assertion failed: Vehiculo debe medir 288 bytes (formato del Proyecto 2)
+vehiculos/Vehiculo.hpp:67:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+######## variante: destructor
+vehiculos/Vehiculo.hpp:67:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+######## variante: copia
+vehiculos/Vehiculo.hpp:67:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte

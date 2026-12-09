@@ -1,0 +1,11 @@
+CASO DE USO 2 - Regresion contra el Proyecto 2
+
+entrada_*.txt        Entradas de pruebas/ del Proyecto 2 (sin cambios; solo se unificaron los saltos de linea).
+salida_p2_*.txt      Salida que produce el programa del Proyecto 2 (proyecto_II.cpp compilado) con cada entrada.
+fecha_generacion.txt Dia en que se generaron las salidas del P2 (se usa para igualar fechas al comparar).
+
+Las salidas que venian en la carpeta pruebas/ del P2 estaban desactualizadas (no coincidian ni con el propio P2),
+por eso se regeneraron. Ver README_V3.md, seccion 8.
+
+Ejecutar:  .\pruebas\ejecutar_pruebas.ps1   (Windows)   |   bash pruebas/ejecutar_pruebas.sh   (Linux / Git Bash / MSYS2)
+Si agregan una entrada nueva, agreguen tambien su salida_p2_*.txt generada con el P2.

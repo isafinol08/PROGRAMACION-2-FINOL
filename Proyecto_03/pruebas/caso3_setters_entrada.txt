@@ -1,0 +1,30 @@
+# ===== CASO 3: los setters protegen el objeto (no se escribe nada en disco) =====
+# --- paso 1: intentar actualizar el anio de un vehiculo a 1900 =====
+1
+3
+ABC123
+Toyota
+Corolla
+# anio fuera de rango (1950-2027): debe ser rechazado
+1900
+# se aborta la actualizacion
+CANCELAR
+# --- paso 2: mostrar el vehiculo, debe conservar su anio (2015) =====
+2
+1
+ABC123
+# volver al menu principal
+0
+# --- paso 3: registrar un repuesto con precio 0 =====
+3
+1
+TST-001
+Repuesto de prueba
+Marca X
+# precio 0: debe ser rechazado
+0
+CANCELAR
+# listar repuestos: el total no cambia
+4
+0
+0

@@ -1,0 +1,288 @@
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# ===== CASO 1: compatibilidad con los .bin del Proyecto 2 (datos_p2/, sin modificar) =====
+# --- listar vehiculos ---
+Seleccione una opcion: 1
+
+=============================================
+            GESTION DE VEHICULOS
+          Vehiculos registrados: 4
+=============================================
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 5
+
+--- LISTA DE VEHICULOS ---
++----+----------+----------------------+------+----------+--------------------+
+| ID | Placa    | Vehiculo             | Anio |       Km | Propietario        |
++----+----------+----------------------+------+----------+--------------------+
+|  1 | ABC123   | Toyota Corolla       | 2015 |    60000 | Juan Perez         |
+|  2 | XYZ789   | Ford Fiesta          | 2018 |    31000 | Maria Lopez        |
+|  3 | LMN456   | Chevrolet Spark LT   | 2021 |    11000 | Pedro G            |
+|  4 | QRS111   | Honda Civic          | 2012 |    95000 | Ana Ruiz           |
++----+----------+----------------------+------+----------+--------------------+
+Total de vehiculos mostrados: 4
+
+=============================================
+            GESTION DE VEHICULOS
+          Vehiculos registrados: 4
+=============================================
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# --- listar mecanicos ---
+Seleccione una opcion: 2
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 4
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 3
+
+--- LISTA DE MECANICOS (activos y dados de baja) ---
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-1000       | MOTOR          | 2020-01-15 |        2 | ACTIVO |
+|  2 | Luis Torres            | V-2000       | FRENOS         | 2021-03-10 |        1 | ACTIVO |
+|  3 | Carla Diaz             | V-3000       | ELECTRICIDAD   | 2019-05-05 |        0 | ACTIVO |
+|  4 | Otro Nombre            | V-4000       | GENERAL        | 2022-02-02 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 4
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 4
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# --- listar repuestos ---
+Seleccione una opcion: 3
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 6
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 4
+
+--- INVENTARIO DE REPUESTOS ---
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+| ID | Codigo   | Nombre                     | Marca        |   Precio | Stock |   Min | Estado       |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+|  1 | FRN-001  | Pastillas freno            | Bosch        |    99.99 |    16 |     5 | OK           |
+|  2 | REP-002  | Filtro aceite              | Mann         |     8.00 |    27 |     5 | OK           |
+|  3 | REP-003  | Bujia                      | NGK          |     4.50 |    50 |    10 | OK           |
+|  4 | REP-004  | Aceite 10W40               | Castrol      |    12.00 |    12 |     5 | OK           |
+|  5 | REP-005  | Correa                     | Gates        |    15.00 |     0 |    15 | BAJO STOCK   |
+|  6 | REP-006  | Bateria                    | Moura        |    80.00 |     6 |     2 | OK           |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+Total de repuestos mostrados: 6
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 6
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# --- listar ordenes (todas) ---
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 4 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 7
+
+--- LISTAR ORDENES ---
+1. Todas
+2. Abiertas
+3. Cerradas
+4. Anuladas
+5. Historial de un vehiculo
+0. Volver
+Seleccione una opcion: 1
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|  Orden | Estado   | Vehiculo                       | Mecanico                   | Apertura   |    Total |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|     #1 | CERRADA  | ABC123 - Toyota Corolla        | Jose Perez                 | 2026-11-29 |   196.00 |
+|     #2 | ABIERTA  | XYZ789 - Ford Fiesta           | Jose Perez                 | 2026-11-29 |    30.00 |
+|     #3 | ABIERTA  | LMN456 - Chevrolet Spark LT    | Jose Perez                 | 2026-11-29 |     0.00 |
+|     #4 | ABIERTA  | QRS111 - Honda Civic           | Luis Torres                | 2026-11-29 |     0.00 |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+Total de ordenes mostradas: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 4 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+
+# --- detalle de la orden 1 (4 lineas): lineas, precios historicos y total ---
+Seleccione una opcion: 6
+
+--- DETALLE DE ORDEN ---
+Numero de orden: 1
++----------------------------------------------------------------+
+| ORDEN DE SERVICIO #1                                           |
++----------------------------------------------------------------+
+| Estado   : CERRADA  Apertura: 2026-11-29                       |
+| Cierre   : 2026-11-29                                          |
+| Vehiculo : ABC123 - Toyota Corolla 2015 (60000 km)             |
+| Dueno    : Juan Perez                                          |
+| Mecanico : Jose Perez (MOTOR)                                  |
+| Falla    : Ruido en el motor                                   |
++----------+---------------------------+------+---------+--------+
+| Codigo   | Repuesto                  | Cant |  P.Unit |  Total |
++----------+---------------------------+------+---------+--------+
+| FRN-001  | Pastillas freno           |    3 |   30.00 |  90.00 |
+| REP-002  | Filtro aceite             |    3 |    8.00 |  24.00 |
+| REP-004  | Aceite 10W40              |    1 |   12.00 |  12.00 |
+| REP-005  | Correa                    |    2 |   15.00 |  30.00 |
++----------+---------------------------+------+---------+--------+
+| Repuestos                                             | 156.00 |
+| Mano de obra                                          |  40.00 |
+| TOTAL                                                 | 196.00 |
++-------------------------------------------------------+--------+
+(Lineas de detalle: 4 | maximo por orden: 20)
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 4 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+
+# --- volver y salir ---
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+         Taller: Taller Prueba C.A.
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 0
+
+[Fin de la entrada]
+
+Hasta pronto.

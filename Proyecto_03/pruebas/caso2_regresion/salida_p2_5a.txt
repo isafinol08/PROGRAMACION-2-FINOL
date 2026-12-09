@@ -1,0 +1,212 @@
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# ##############################################################
+# CASO DE USO 5 (ejecucion A): Anulacion con reversion en disco
+# ##############################################################
+# Stock de los repuestos ANTES de anular (FRN-001 = 5)
+Seleccione una opcion: 3
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 16
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 6
+
+--- ELIMINAR REPUESTO (escriba CANCELAR para abortar) ---
+Codigo del repuesto: 0
+ERROR: No existe un repuesto con el codigo '0'.
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 16
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+
+# 1) Anular la orden #2 (CERRADA, con 15 lineas)
+Seleccione una opcion: 4
+
+--- INVENTARIO DE REPUESTOS ---
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+| ID | Codigo   | Nombre                     | Marca        |   Precio | Stock |   Min | Estado       |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+|  1 | FRN-001  | Pastillas delanteras       | Brembo       |    25.00 |     5 |     3 | OK           |
+|  2 | FRN-014  | Liquido de frenos DOT4     | Bosch        |    12.50 |     4 |     2 | OK           |
+|  3 | FIL-020  | Filtro de aceite           | Mann         |     8.00 |     4 |     2 | OK           |
+|  4 | BUJ-005  | Bujia de iridio            | NGK          |     4.50 |     2 |     5 | BAJO STOCK   |
+|  5 | REP-006  | Repuesto 006               | Generica     |    10.00 |    19 |     2 | OK           |
+|  6 | REP-007  | Repuesto 007               | Generica     |    10.00 |    19 |     2 | OK           |
+|  7 | REP-008  | Repuesto 008               | Generica     |    10.00 |    19 |     2 | OK           |
+|  8 | REP-009  | Repuesto 009               | Generica     |    10.00 |    19 |     2 | OK           |
+|  9 | REP-010  | Repuesto 010               | Generica     |    10.00 |    19 |     2 | OK           |
+| 10 | REP-011  | Repuesto 011               | Generica     |    10.00 |    19 |     2 | OK           |
+| 11 | REP-012  | Repuesto 012               | Generica     |    10.00 |    19 |     2 | OK           |
+| 12 | REP-013  | Repuesto 013               | Generica     |    10.00 |    19 |     2 | OK           |
+| 13 | REP-014  | Repuesto 014               | Generica     |    10.00 |    19 |     2 | OK           |
+| 14 | REP-015  | Repuesto 015               | Generica     |    10.00 |    19 |     2 | OK           |
+| 15 | REP-016  | Repuesto 016               | Generica     |    10.00 |    19 |     2 | OK           |
+| 16 | REP-017  | Repuesto 017               | Generica     |    10.00 |    19 |     2 | OK           |
++----+----------+----------------------------+--------------+----------+-------+-------+--------------+
+Total de repuestos mostrados: 16
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 16
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 5
+
+--- CAMBIAR PRECIO (escriba CANCELAR para abortar) ---
+Codigo del repuesto: 2
+ERROR: No existe un repuesto con el codigo '2'.
+
+=============================================
+           INVENTARIO DE REPUESTOS
+          Repuestos registrados: 16
+=============================================
+1. Registrar repuesto
+2. Buscar repuesto
+3. Registrar entrada de mercancia
+4. Listar repuestos
+5. Cambiar precio
+6. Eliminar repuesto
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: S
+ERROR: 'S' no es una opcion valida.
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Verificar estado ANULADA
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 6
+
+--- DETALLE DE ORDEN ---
+Numero de orden: 2
++----------------------------------------------------------------+
+| ORDEN DE SERVICIO #2                                           |
++----------------------------------------------------------------+
+| Estado   : CERRADA  Apertura: 2026-12-09                       |
+| Cierre   : 2026-12-09                                          |
+| Vehiculo : XY987ZW - Chevrolet Aveo 2009 (128300 km)           |
+| Dueno    : Maria Gonzalez                                      |
+| Mecanico : Ana Rojas (MOTOR)                                   |
+| Falla    : Revision general                                    |
++----------+---------------------------+------+---------+--------+
+| Codigo   | Repuesto                  | Cant |  P.Unit |  Total |
++----------+---------------------------+------+---------+--------+
+| FRN-001  | Pastillas delanteras      |    1 |   25.00 |  25.00 |
+| FRN-014  | Liquido de frenos DOT4    |    1 |   12.50 |  12.50 |
+| FIL-020  | Filtro de aceite          |    1 |    8.00 |   8.00 |
+| BUJ-005  | Bujia de iridio           |    1 |    4.50 |   4.50 |
+| REP-006  | Repuesto 006              |    1 |   10.00 |  10.00 |
+| REP-007  | Repuesto 007              |    1 |   10.00 |  10.00 |
+| REP-008  | Repuesto 008              |    1 |   10.00 |  10.00 |
+| REP-009  | Repuesto 009              |    1 |   10.00 |  10.00 |
+| REP-010  | Repuesto 010              |    1 |   10.00 |  10.00 |
+| REP-011  | Repuesto 011              |    1 |   10.00 |  10.00 |
+| REP-012  | Repuesto 012              |    1 |   10.00 |  10.00 |
+| REP-013  | Repuesto 013              |    1 |   10.00 |  10.00 |
+| REP-014  | Repuesto 014              |    1 |   10.00 |  10.00 |
+| REP-015  | Repuesto 015              |    1 |   10.00 |  10.00 |
+| REP-016  | Repuesto 016              |    1 |   10.00 |  10.00 |
+| REP-017  | Repuesto 017              |    1 |   10.00 |  10.00 |
++----------+---------------------------+------+---------+--------+
+| Repuestos                                             | 170.00 |
+| Mano de obra                                          |  20.00 |
+| TOTAL                                                 | 190.00 |
++-------------------------------------------------------+--------+
+(Lineas de detalle: 16 | maximo por orden: 20)
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Salir del programa (los datos quedan guardados en la carpeta datos/)
+Seleccione una opcion: 0
+Seguro que desea salir? Sus datos ya estan guardados en disco (S/N): S
+
+Hasta pronto.

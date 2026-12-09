@@ -1,0 +1,2 @@
+ERROR: No se pudo preparar el archivo 'datos/mecanicos.bin'. Revise los permisos de la carpeta.
+codigo de salida del programa: 1   (se esperaba 1)

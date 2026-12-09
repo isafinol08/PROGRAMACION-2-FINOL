@@ -1,0 +1,848 @@
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# ##############################################################
+# CASO DE USO 8: Reportes
+# ##############################################################
+# (preparacion) Completar ordenes cerradas, abiertas y anuladas entre 3 mecanicos (8 ordenes en total)
+# Orden #4 (Ana): 2 de FRN-001 y 1 de BUJ-005, mano de obra 25 -> CERRADA
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 4
+Codigo del repuesto: FRN-001
+Stock disponible de 'Pastillas delanteras': 5
+Cantidad: 2
+Se agregaron 2 unidad(es) de 'Pastillas delanteras' a la orden #4. Stock restante: 3.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 4
+Codigo del repuesto: BUJ-005
+Stock disponible de 'Bujia de iridio': 2
+Cantidad: 1
+Se agregaron 1 unidad(es) de 'Bujia de iridio' a la orden #4. Stock restante: 1.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 4
+Mano de obra: 25
+Cerrar esta orden? Ya no podra modificarse (S/N): S
+Orden #4 cerrada correctamente. Total: 79.50
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Orden #5 (Ana): 2 de FIL-020 y 3 de REP-006, sin mano de obra -> CERRADA
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 5
+Codigo del repuesto: FIL-020
+Stock disponible de 'Filtro de aceite': 4
+Cantidad: 2
+Se agregaron 2 unidad(es) de 'Filtro de aceite' a la orden #5. Stock restante: 2.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 5
+Codigo del repuesto: REP-006
+Stock disponible de 'Repuesto 006': 19
+Cantidad: 3
+Se agregaron 3 unidad(es) de 'Repuesto 006' a la orden #5. Stock restante: 16.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 5
+Mano de obra: 0
+Cerrar esta orden? Ya no podra modificarse (S/N): S
+Orden #5 cerrada correctamente. Total: 46.00
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Orden #6 (Ana): 4 de REP-007 y luego se ANULA (no debe sumar en los reportes)
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 6
+ERROR: No existe la orden #6.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: REP-007
+ERROR: 'REP-007' no es una opcion valida.
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 0
+ERROR: El valor debe ser mayor o igual a 1.
+Numero de orden: 4
+ERROR: La orden #4 esta CERRADA y no puede modificarse.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 5
+
+--- ANULAR ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 6
+ERROR: No existe la orden #6.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: S
+ERROR: 'S' no es una opcion valida.
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Orden #8 (Luis): 2 de REP-008, mano de obra 50 -> CERRADA. La orden #7 de Luis queda ABIERTA (no suma)
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: XY987ZW
+Vehiculo: XY987ZW - Chevrolet Aveo (128300 km), propietario Maria Gonzalez
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        1 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+ID del mecanico: 3
+Kilometraje de ingreso: 128300
+Falla reportada: Cambio de correa
+Se abrira una orden para 'XY987ZW' con el mecanico Luis Fuenmayor (128300 km).
+Abrir esta orden? (S/N): S
+Orden #6 abierta para el vehiculo 'XY987ZW' con el mecanico Luis Fuenmayor.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 8
+ERROR: No existe la orden #8.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: REP-008
+ERROR: 'REP-008' no es una opcion valida.
+Seleccione una opcion: 2
+
+--- AGREGAR REPUESTO A ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 0
+ERROR: El valor debe ser mayor o igual a 1.
+Numero de orden: 4
+ERROR: La orden #4 esta CERRADA y no puede modificarse.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 4
+
+--- CERRAR ORDEN (escriba CANCELAR para abortar) ---
+Numero de orden: 8
+ERROR: No existe la orden #8.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 50
+ERROR: Elija una opcion entre 0 y 7.
+Seleccione una opcion: S
+ERROR: 'S' no es una opcion valida.
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Listar todas las ordenes: 5 cerradas, 2 anuladas y 1 abierta
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 7
+
+--- LISTAR ORDENES ---
+1. Todas
+2. Abiertas
+3. Cerradas
+4. Anuladas
+5. Historial de un vehiculo
+0. Volver
+Seleccione una opcion: 1
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|  Orden | Estado   | Vehiculo                       | Mecanico                   | Apertura   |    Total |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|     #1 | ABIERTA  | AB123CD - Toyota Corolla       | Jose Perez                 | 2026-12-09 |   117.00 |
+|     #2 | CERRADA  | XY987ZW - Chevrolet Aveo       | Ana Rojas                  | 2026-12-09 |   190.00 |
+|     #3 | ABIERTA  | PQ222BB - Mazda Tres           | Ana Rojas                  | 2026-12-09 |     0.00 |
+|     #4 | CERRADA  | PQ333CC - Kia Rio              | Ana Rojas                  | 2026-12-09 |    79.50 |
+|     #5 | CERRADA  | XY987ZW - Chevrolet Aveo       | Ana Rojas                  | 2026-12-09 |    46.00 |
+|     #6 | ABIERTA  | XY987ZW - Chevrolet Aveo       | Luis Fuenmayor             | 2026-12-09 |     0.00 |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+Total de ordenes mostradas: 6
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 6 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# 1) Reporte 1: historial del vehiculo AB123CD (ordenes y total facturado en CERRADAS)
+Seleccione una opcion: 5
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- REPORTE 1: HISTORIAL DE VEHICULO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: AB123CD
+
+  Vehiculo    : AB123CD - Toyota Corolla 2015  (ID 1)
+  Kilometraje : 45000 km
+  Propietario : Maria Gonzalez  |  Cedula: V-12345678  |  Tel: 0414-1111111
+  Registrado  : 2026-12-09
+
+Ordenes del vehiculo:
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|  Orden | Estado   | Vehiculo                       | Mecanico                   | Apertura   |    Total |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+|     #1 | ABIERTA  | AB123CD - Toyota Corolla       | Jose Perez                 | 2026-12-09 |   117.00 |
++--------+----------+--------------------------------+----------------------------+------------+----------+
+Total de ordenes mostradas: 1
+Total facturado en ordenes CERRADAS: 0.00
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# 2) Reporte 2: repuestos mas utilizados (solo ordenes CERRADAS)
+Seleccione una opcion: 5
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 2
+
+--- REPORTE 2: REPUESTOS MAS UTILIZADOS (ordenes CERRADAS) ---
++----+----------+--------------------------------+----------+
+|  # | Codigo   | Repuesto                       | Unidades |
++----+----------+--------------------------------+----------+
+|  1 | REP-006  | Repuesto 006                   |        4 |
+|  2 | FRN-001  | Pastillas delanteras           |        3 |
+|  3 | FIL-020  | Filtro de aceite               |        3 |
+|  4 | BUJ-005  | Bujia de iridio                |        2 |
+|  5 | FRN-014  | Liquido de frenos DOT4         |        1 |
+|  6 | REP-007  | Repuesto 007                   |        1 |
+|  7 | REP-008  | Repuesto 008                   |        1 |
+|  8 | REP-009  | Repuesto 009                   |        1 |
+|  9 | REP-010  | Repuesto 010                   |        1 |
+| 10 | REP-011  | Repuesto 011                   |        1 |
++----+----------+--------------------------------+----------+
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# 3) Reporte 3: facturacion por mecanico (Jose aparece como BAJA; Jose: repuestos 117.00)
+Seleccione una opcion: 5
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 3
+
+--- REPORTE 3: FACTURACION POR MECANICO (ordenes CERRADAS) ---
++----------------------------+---------+------------+------------+
+| Mecanico                   | Ordenes |    M. obra |  Repuestos |
++----------------------------+---------+------------+------------+
+| Jose Perez                 |       0 |       0.00 |       0.00 |
+| Ana Rojas                  |       3 |      45.00 |     270.50 |
+| Luis Fuenmayor             |       0 |       0.00 |       0.00 |
++----------------------------+---------+------------+------------+
+(Las ordenes abiertas y anuladas no suman en los totales.)
+
+=============================================
+                  REPORTES
+=============================================
+1. Historial de un vehiculo
+2. Repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Verificacion de integridad final
+Seleccione una opcion: 6
+
+=============================================
+                MANTENIMIENTO
+=============================================
+1. Verificar integridad
+2. Crear respaldo (backup)
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- VERIFICACION DE INTEGRIDAD ---
+=========================================================
+ REPORTE DE INTEGRIDAD DEL SISTEMA                       
+=========================================================
+ Vehiculos verificados : 6
+ Mecanicos verificados : 3
+ Repuestos verificados : 16
+ Ordenes verificadas   : 6
+ Lineas de detalle     : 24
+
+ Problemas encontrados : 0
+ Estado: SISTEMA INTEGRO
+=========================================================
+
+=============================================
+                MANTENIMIENTO
+=============================================
+1. Verificar integridad
+2. Crear respaldo (backup)
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Salir del programa (los datos quedan guardados en la carpeta datos/)
+Seleccione una opcion: 0
+Seguro que desea salir? Sus datos ya estan guardados en disco (S/N): S
+
+Hasta pronto.

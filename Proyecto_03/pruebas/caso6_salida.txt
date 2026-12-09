@@ -1,0 +1,3 @@
+CASO 6 - Validaciones x;  /  Formatos x;  en main.cpp
+m.cpp:2:27: error: use of deleted function 'Validaciones::Validaciones()'
+m.cpp:2:23: error: use of deleted function 'Formatos::Formatos()'

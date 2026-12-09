@@ -1,0 +1,464 @@
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# ##############################################################
+# CASO DE USO 6: Baja de mecanico e historial
+# ##############################################################
+# (preparacion) registrar un tercer mecanico: Luis Fuenmayor = ID 3
+Seleccione una opcion: 2
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 2
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- REGISTRAR MECANICO (escriba CANCELAR para abortar) ---
+Nombre completo: Luis Fuenmayor
+Cedula: V-33333333
+Especialidad (MOTOR/FRENOS/ELECTRICIDAD/SUSPENSION/GENERAL): GENERAL
+Fecha de ingreso (YYYY-MM-DD): 2023-09-01
+
+Datos a guardar: Luis Fuenmayor | Cedula V-33333333 | GENERAL | Ingreso 2023-09-01
+Guardar este mecanico? (S/N): S
+Mecanico 'Luis Fuenmayor' registrado correctamente (ID 3).
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 3
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# (preparacion) Jose abre una orden para AB123CD (sera la orden #3)
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: AB123CD
+Vehiculo: AB123CD - Toyota Corolla (45000 km), propietario Maria Gonzalez
+ERROR: El vehiculo 'AB123CD' ya tiene la orden #1 ABIERTA.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: 46000
+ERROR: La placa '46000' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: Falla de arranque
+ERROR: Maximo 9 caracteres.
+Placa del vehiculo: S
+ERROR: La placa 'S' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 0
+ERROR: La placa '0' no es valida (6 o 7 caracteres alfanumericos).
+
+# 1) Dar de baja a Jose con una orden ABIERTA -> rechazado
+Placa del vehiculo: 2
+ERROR: La placa '2' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 1
+ERROR: La placa '1' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: S
+ERROR: La placa 'S' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 0
+ERROR: La placa '0' no es valida (6 o 7 caracteres alfanumericos).
+
+# 2) Cerrar esa orden (mano de obra 30) y darlo de baja -> aceptado
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 3
+ERROR: La placa '3' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 30
+ERROR: La placa '30' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: S
+ERROR: La placa 'S' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 0
+ERROR: La placa '0' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 2
+ERROR: La placa '2' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 1
+ERROR: La placa '1' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: S
+ERROR: La placa 'S' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 0
+ERROR: La placa '0' no es valida (6 o 7 caracteres alfanumericos).
+
+# 3) Mostrar sus ordenes cerradas: siguen mostrando su nombre, marcado (BAJA)
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 7
+ERROR: La placa '7' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 3
+ERROR: La placa '3' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 0
+ERROR: La placa '0' no es valida (6 o 7 caracteres alfanumericos).
+
+# 4) Abrir una orden nueva con ese mecanico -> rechazado
+Placa del vehiculo: 4
+ERROR: La placa '4' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: 1
+ERROR: La placa '1' no es valida (6 o 7 caracteres alfanumericos).
+Placa del vehiculo: PQ111AA
+Vehiculo: PQ111AA - Honda Civic (150000 km), propietario Luis Perez
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        0 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+ID del mecanico: 1
+Kilometraje de ingreso: 0
+
+# (extra) Limite de 3 ordenes ABIERTAS por mecanico: Ana (ID 2) abre 3 y la cuarta se rechaza
+Falla reportada: 4
+Se abrira una orden para 'PQ111AA' con el mecanico Jose Perez (0 km).
+Abrir esta orden? (S/N): 1
+ERROR: Responda S o N.
+Abrir esta orden? (S/N): PQ111AA
+ERROR: Responda S o N.
+Abrir esta orden? (S/N): 2
+ERROR: Responda S o N.
+Abrir esta orden? (S/N): 150000
+ERROR: Responda S o N.
+Abrir esta orden? (S/N): Ruido en motor
+ERROR: Responda S o N.
+Abrir esta orden? (S/N): S
+ERROR: El kilometraje 0 es menor al ultimo registrado del vehiculo 'PQ111AA' (150000 km).
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 2 (abiertas: 1)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: PQ222BB
+Vehiculo: PQ222BB - Mazda Tres (30000 km), propietario Ana Salas
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        0 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+ID del mecanico: 2
+Kilometraje de ingreso: 30000
+Falla reportada: Recalentamiento
+Se abrira una orden para 'PQ222BB' con el mecanico Ana Rojas (30000 km).
+Abrir esta orden? (S/N): S
+Orden #3 abierta para el vehiculo 'PQ222BB' con el mecanico Ana Rojas.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 3 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 3 (abiertas: 2)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: PQ333CC
+Vehiculo: PQ333CC - Kia Rio (20000 km), propietario Jorge Diaz
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        1 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+ID del mecanico: 2
+Kilometraje de ingreso: 20000
+Falla reportada: Vibracion
+Se abrira una orden para 'PQ333CC' con el mecanico Ana Rojas (20000 km).
+Abrir esta orden? (S/N): S
+Orden #4 abierta para el vehiculo 'PQ333CC' con el mecanico Ana Rojas.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 4 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+Seleccione una opcion: 4
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 4 (abiertas: 3)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 1
+
+--- ABRIR ORDEN DE SERVICIO (escriba CANCELAR para abortar) ---
+Placa del vehiculo: XY987ZW
+Vehiculo: XY987ZW - Chevrolet Aveo (128300 km), propietario Maria Gonzalez
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        2 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+ID del mecanico: 2
+Kilometraje de ingreso: 128300
+Falla reportada: Humo azul
+Se abrira una orden para 'XY987ZW' con el mecanico Ana Rojas (128300 km).
+Abrir esta orden? (S/N): S
+Orden #5 abierta para el vehiculo 'XY987ZW' con el mecanico Ana Rojas.
+
+=============================================
+             ORDENES DE SERVICIO
+          Ordenes: 5 (abiertas: 4)
+=============================================
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+7. Listar ordenes
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Estado final de los mecanicos (Jose de baja, Ana con 3 ordenes abiertas)
+Seleccione una opcion: 2
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 3
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 3
+
+--- LISTA DE MECANICOS (activos y dados de baja) ---
++----+------------------------+--------------+----------------+------------+----------+--------+
+| ID | Nombre                 | Cedula       | Especialidad   | Ingreso    | Abiertas | Estado |
++----+------------------------+--------------+----------------+------------+----------+--------+
+|  1 | Jose Perez             | V-11111111   | FRENOS         | 2024-03-15 |        1 | ACTIVO |
+|  2 | Ana Rojas              | V-22222222   | MOTOR          | 2025-02-28 |        3 | ACTIVO |
+|  3 | Luis Fuenmayor         | V-33333333   | GENERAL        | 2023-09-01 |        0 | ACTIVO |
++----+------------------------+--------------+----------------+------------+----------+--------+
+Total de mecanicos mostrados: 3
+
+=============================================
+            GESTION DE MECANICOS
+            Mecanicos activos: 3
+=============================================
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Listar mecanicos
+4. Dar de baja mecanico
+0. Volver al menu principal
+=============================================
+Seleccione una opcion: 0
+
+=============================================
+        SISTEMA DE GESTION DE TALLER
+        Taller: Autoservicio El Lago
+=============================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+=============================================
+
+# Salir del programa (los datos quedan guardados en la carpeta datos/)
+Seleccione una opcion: 0
+Seguro que desea salir? Sus datos ya estan guardados en disco (S/N): S
+
+Hasta pronto.
