@@ -38,7 +38,7 @@ bash pruebas/ejecutar_pruebas.sh                                          # caso
 powershell -ExecutionPolicy Bypass -File .\pruebas\ejecutar_pruebas.ps1   # casos 1 a 3
 ```
 
-## 3. Firmas públicas
+## 3. Clases con Firmas públicas
 
 Los setters retornan `bool`: si rechazan el valor, el objeto conserva el anterior. Las operaciones retornan `Resultado`, que `Interfaz` traduce a mensajes.
 
