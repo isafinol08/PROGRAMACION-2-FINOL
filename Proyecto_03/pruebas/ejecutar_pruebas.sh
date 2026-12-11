@@ -30,7 +30,7 @@ correr caso1 "$P/caso1_compatibilidad_salida.txt" "$P/caso1_compatibilidad_entra
 echo "== Caso 3: setters que protegen el objeto"
 correr caso3 "$P/caso3_setters_salida.txt" "$P/caso3_setters_entrada.txt" solo_lectura
 
-echo "== Caso 2: regresion contra el Proyecto 2 (17 ejecuciones encadenadas, igual que ejecutar_pruebas.sh del P2)"
+echo "== Caso 2: regresion contra el Proyecto 2 (18 ejecuciones encadenadas, igual que ejecutar_pruebas.sh del P2)"
 if [ $GENERAR = 0 ]; then
     R="$P/caso2_regresion"; HOY=$(date +%F); GEN=$(tr -d '\r\n' < "$R/fecha_generacion.txt")
     # La fecha del dia y el nombre del backup cambian en cada ejecucion: se igualan antes de comparar

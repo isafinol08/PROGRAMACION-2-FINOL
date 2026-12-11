@@ -1,0 +1,6 @@
+*.o
+*.d
+*.exe
+pruebas/_trabajo/
+pruebas/_obtenidas/
+backup_*/

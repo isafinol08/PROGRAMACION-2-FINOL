@@ -1,0 +1,39 @@
+== Caso 1: compatibilidad con los .bin del Proyecto 2
+  PASA   caso1: la salida coincide con la esperada
+  PASA   caso1: ningun .bin cambio
+== Caso 3: setters que protegen el objeto
+  PASA   caso3: la salida coincide con la esperada
+  PASA   caso3: ningun .bin cambio
+== Caso 2: regresion contra el Proyecto 2 (18 ejecuciones encadenadas, igual que ejecutar_pruebas.sh del P2)
+  PASA   caso 2 / 0_poblar: salida identica a la del P2
+  PASA   caso 2 / 1a: salida identica a la del P2
+  PASA   caso 2 / 1b: salida identica a la del P2
+  PASA   caso 2 / 2: salida identica a la del P2
+  PASA   caso 2 / 3a: salida identica a la del P2
+  PASA   caso 2 / 3b: salida identica a la del P2
+  PASA   caso 2 / 3c: salida identica a la del P2
+  PASA   caso 2 / 4a: salida identica a la del P2
+  PASA   caso 2 / 4b: salida identica a la del P2
+  PASA   caso 2 / 5a: salida identica a la del P2
+  PASA   caso 2 / 5b: salida identica a la del P2
+  PASA   caso 2 / 6: salida identica a la del P2
+  PASA   caso 2 / 7a: salida identica a la del P2
+  PASA   caso 2 / 7b: salida identica a la del P2
+  PASA   caso 2 / 8: salida identica a la del P2
+  PASA   caso 2 / 9a: salida identica a la del P2
+  PASA   caso 2 / 9b: salida identica a la del P2
+  PASA   caso 2 / 9c: salida identica a la del P2
+== Caso 4: la compatibilidad se protege sola (static_assert)
+  PASA   std::string en Vehiculo: la compilacion falla
+  PASA   el error es un static_assert
+== Caso 5: compilacion incremental
+  PASA   solo se recompila 1 archivo .cpp
+  PASA   ese archivo es OperacionesRepuestos.cpp
+  PASA   el programa se vuelve a enlazar
+== Caso 6: las utilidades no se instancian
+  PASA   Validaciones x;  no compila
+  PASA   el error es por constructor eliminado/privado
+  PASA   Formatos x;  no compila
+  PASA   el error es por constructor eliminado/privado
+
+TODO PASA

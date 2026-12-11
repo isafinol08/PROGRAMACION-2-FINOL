@@ -419,9 +419,9 @@ Viven en `OperacionesOrdenes`. En nuestro diseño las líneas no forman parte de
 | 1. Compatibilidad (orden 1, 4 líneas, total 196.00) | `caso1_compatibilidad_entrada.txt` y `_salida.txt` |
 | 2. Regresión | `caso2_regresion/` y `caso2_diff_resultado.txt` |
 | 3. Setters (año 1900, precio 0) | `caso3_setters_entrada.txt` y `_salida.txt` |
-| 4. `static_assert` | `caso4_resultado.txt` |
-| 5. Compilación incremental | `caso5_resultado.txt` |
-| 6. Utilidades no instanciables | `caso6_resultado.txt` |
+| 4. `static_assert` | `caso4_salida.txt` |
+| 5. Compilación incremental | `caso5_salida.txt` |
+| 6. Utilidades no instanciables | `caso6_salida.txt` |
 
 Mensaje del caso 4 al agregar un `std::string` a `Vehiculo`:
 

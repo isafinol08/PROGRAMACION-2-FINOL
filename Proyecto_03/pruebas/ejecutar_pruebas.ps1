@@ -16,14 +16,14 @@ function Resultado($ok, $texto) {
     if ($ok) { Write-Host "  PASA   $texto" } else { Write-Host "  FALLA  $texto"; $script:fallas++ }
 }
 
-function Nuevo-Trabajo() {
+function Initialize-Trabajo() {
     if (Test-Path $trabajo) { Remove-Item -Recurse -Force $trabajo }
     New-Item -ItemType Directory $trabajo | Out-Null
 }
 
 # ---------- Casos 1 y 3: salida esperada + ningun .bin cambia ----------
-function Correr-Simple($nombre, $esperada, $entrada) {
-    Nuevo-Trabajo
+function Invoke-Simple($nombre, $esperada, $entrada) {
+    Initialize-Trabajo
     Copy-Item -Recurse "$p\datos_p2" "$trabajo\datos"
     # Rutas relativas desde pruebas\_trabajo (evita problemas con espacios en la ruta del proyecto)
     Push-Location $trabajo
@@ -39,12 +39,12 @@ function Correr-Simple($nombre, $esperada, $entrada) {
 }
 
 Write-Host "== Caso 1: compatibilidad con los .bin del Proyecto 2"
-Correr-Simple "caso1" "caso1_compatibilidad_salida.txt" "caso1_compatibilidad_entrada.txt"
+Invoke-Simple "caso1" "caso1_compatibilidad_salida.txt" "caso1_compatibilidad_entrada.txt"
 Write-Host "== Caso 3: setters que protegen el objeto"
-Correr-Simple "caso3" "caso3_setters_salida.txt" "caso3_setters_entrada.txt"
+Invoke-Simple "caso3" "caso3_setters_salida.txt" "caso3_setters_entrada.txt"
 
 # ---------- Caso 2: regresion contra el Proyecto 2 ----------
-Write-Host "== Caso 2: regresion contra el Proyecto 2 (17 ejecuciones encadenadas)"
+Write-Host "== Caso 2: regresion contra el Proyecto 2 (18 ejecuciones encadenadas)"
 $hoy = Get-Date -Format "yyyy-MM-dd"
 $gen = (Get-Content "$R\fecha_generacion.txt" -TotalCount 1).Trim()
 # La fecha del dia y el nombre del backup cambian en cada ejecucion: se igualan antes de comparar
@@ -67,7 +67,7 @@ function Ejec($sub, $n) {
     return $codigo
 }
 
-Nuevo-Trabajo
+Initialize-Trabajo
 foreach ($d in "poblar", "cadena", "v9") { New-Item -ItemType Directory "$trabajo\$d" | Out-Null }
 
 # origen de datos para las validaciones (9a-9c): el que genera la entrada de "poblar"
